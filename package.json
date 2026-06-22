@@ -1,0 +1,42 @@
+{
+  "name": "hris-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enterprise Multi-Tenant HRIS SaaS Platform — Phase 1: Database Layer",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "db:provision-tenant": "tsx scripts/provision-tenant.ts",
+    "db:seed-platform": "tsx scripts/seed-platform-admin.ts",
+    "db:seed-tenant": "tsx scripts/seed-tenant.ts",
+    "db:list-tenants": "tsx scripts/list-tenants.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "inngest": "^3.14.0",
+    "jose": "^5.6.3",
+    "mongodb": "^6.8.0",
+    "next": "14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.14.15",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.7",
+    "tsx": "^4.16.5",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
